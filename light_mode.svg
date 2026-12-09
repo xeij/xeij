@@ -22,25 +22,24 @@
 <text x="368.8" y="42" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">shaya</tspan><tspan fill="#1f2328">@</tspan><tspan fill="#0e7490" font-weight="700">xeij</tspan></text>
 <text x="368.8" y="60" xml:space="preserve"><tspan fill="#1f2328">----------</tspan></text>
 <text x="368.8" y="78" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">OS</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">macOS 26, Arch Linux</tspan></text>
-<text x="368.8" y="96" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Uptime</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">24 years</tspan></text>
-<text x="368.8" y="114" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Host</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">MacBook Air M5 (2026)</tspan></text>
-<text x="368.8" y="132" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Host.Legacy</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">ThinkPad, Arch Linux + i3</tspan></text>
-<text x="368.8" y="150" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Kernel</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">M.Sc. AI, UPC Barcelona</tspan></text>
-<text x="368.8" y="168" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Shell</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">zsh + Starship</tspan></text>
-<text x="368.8" y="186" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Editor</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Neovim</tspan></text>
-<text x="368.8" y="222" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Programming</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Python, C++, Rust, TypeScript, SQL</tspan></text>
-<text x="368.8" y="240" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.ML</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">PyTorch, scikit-learn, XGBoost, LangGraph</tspan></text>
-<text x="368.8" y="258" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Cloud</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">AWS, Docker, Kubernetes, Terraform</tspan></text>
-<text x="368.8" y="276" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Data</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">PostgreSQL, Redis, Kafka</tspan></text>
-<text x="368.8" y="294" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Real</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">English, Persian, Spanish</tspan></text>
-<text x="368.8" y="312" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Hobbies.Software</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Minecraft Modding, Game AI</tspan></text>
-<text x="368.8" y="330" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Hobbies.Markets</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Options, Quant Finance</tspan></text>
-<text x="368.8" y="348" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Research</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">ML Models, Multi Agent Systems, Computer Vision</tspan></text>
-<rect x="368.8" y="370" width="24.4" height="24" fill="#aa0000"/>
-<rect x="393.2" y="370" width="24.4" height="24" fill="#00aa00"/>
-<rect x="417.6" y="370" width="24.4" height="24" fill="#aa5500"/>
-<rect x="442.0" y="370" width="24.4" height="24" fill="#0000aa"/>
-<rect x="466.3" y="370" width="24.4" height="24" fill="#aa00aa"/>
-<rect x="490.7" y="370" width="24.4" height="24" fill="#00aaaa"/>
-<rect x="515.1" y="370" width="24.4" height="24" fill="#aaaaaa"/>
+<text x="368.8" y="96" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Host</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Air M5</tspan></text>
+<text x="368.8" y="114" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Host.Legacy</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">ThinkPad, Arch Linux + i3</tspan></text>
+<text x="368.8" y="132" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Kernel</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">M.Sc. AI, UPC Barcelona</tspan></text>
+<text x="368.8" y="150" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Shell</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">zsh + Starship</tspan></text>
+<text x="368.8" y="168" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Editor</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Neovim</tspan></text>
+<text x="368.8" y="204" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Programming</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Python, C++, Rust, TypeScript, SQL</tspan></text>
+<text x="368.8" y="222" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.ML</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">PyTorch, scikit-learn, XGBoost, LangGraph</tspan></text>
+<text x="368.8" y="240" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Cloud</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">AWS, Docker, Kubernetes, Terraform</tspan></text>
+<text x="368.8" y="258" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Data</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">PostgreSQL, Redis, Kafka</tspan></text>
+<text x="368.8" y="276" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Real</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">English, Persian, Spanish</tspan></text>
+<text x="368.8" y="294" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Hobbies.Software</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Minecraft Modding, Game AI</tspan></text>
+<text x="368.8" y="312" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Hobbies.Markets</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Options, Quant Finance</tspan></text>
+<text x="368.8" y="330" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Research</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">ML Models, Multi Agent Systems, Computer Vision</tspan></text>
+<rect x="368.8" y="352" width="24.4" height="24" fill="#aa0000"/>
+<rect x="393.2" y="352" width="24.4" height="24" fill="#00aa00"/>
+<rect x="417.6" y="352" width="24.4" height="24" fill="#aa5500"/>
+<rect x="442.0" y="352" width="24.4" height="24" fill="#0000aa"/>
+<rect x="466.3" y="352" width="24.4" height="24" fill="#aa00aa"/>
+<rect x="490.7" y="352" width="24.4" height="24" fill="#00aaaa"/>
+<rect x="515.1" y="352" width="24.4" height="24" fill="#aaaaaa"/>
 </svg>
