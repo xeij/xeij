@@ -1,46 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="422" viewBox="0 0 860 422" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="404" viewBox="0 0 860 404" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5">
 <rect width="100%" height="100%" rx="6" fill="#ffffff"/>
-<text x="28" y="52" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">                   -`</tspan></text>
-<text x="28" y="70" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">                  .o+`</tspan></text>
-<text x="28" y="88" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">                 `ooo/</tspan></text>
-<text x="28" y="106" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">                `+oooo:</tspan></text>
-<text x="28" y="124" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">               `+oooooo:</tspan></text>
-<text x="28" y="142" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">               -+oooooo+:</tspan></text>
-<text x="28" y="160" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">             `/:-:++oooo+:</tspan></text>
-<text x="28" y="178" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">            `/++++/+++++++:</tspan></text>
-<text x="28" y="196" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">           `/++++++++++++++:</tspan></text>
-<text x="28" y="214" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">          `/+++ooooooooooooo/`</tspan></text>
-<text x="28" y="232" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">         ./ooosssso++osssssso+`</tspan></text>
-<text x="28" y="250" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">        .oossssso-````/ossssss+`</tspan></text>
-<text x="28" y="268" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">       -osssssso.      :ssssssso.</tspan></text>
-<text x="28" y="286" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">      :osssssss/        osssso+++.</tspan></text>
-<text x="28" y="304" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">     /ossssssss/        +ssssooo/-</tspan></text>
-<text x="28" y="322" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">   `/ossssso+/:-        -:/+osssso+-</tspan></text>
-<text x="28" y="340" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">  `+sso+:-`                 `.-/+oso:</tspan></text>
-<text x="28" y="358" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700"> `++:.                           `-/+/</tspan></text>
-<text x="28" y="376" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700"> .`                                 `/</tspan></text>
+<text x="28" y="43" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">                   -`</tspan></text>
+<text x="28" y="61" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">                  .o+`</tspan></text>
+<text x="28" y="79" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">                 `ooo/</tspan></text>
+<text x="28" y="97" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">                `+oooo:</tspan></text>
+<text x="28" y="115" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">               `+oooooo:</tspan></text>
+<text x="28" y="133" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">               -+oooooo+:</tspan></text>
+<text x="28" y="151" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">             `/:-:++oooo+:</tspan></text>
+<text x="28" y="169" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">            `/++++/+++++++:</tspan></text>
+<text x="28" y="187" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">           `/++++++++++++++:</tspan></text>
+<text x="28" y="205" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">          `/+++ooooooooooooo/`</tspan></text>
+<text x="28" y="223" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">         ./ooosssso++osssssso+`</tspan></text>
+<text x="28" y="241" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">        .oossssso-````/ossssss+`</tspan></text>
+<text x="28" y="259" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">       -osssssso.      :ssssssso.</tspan></text>
+<text x="28" y="277" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">      :osssssss/        osssso+++.</tspan></text>
+<text x="28" y="295" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">     /ossssssss/        +ssssooo/-</tspan></text>
+<text x="28" y="313" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">   `/ossssso+/:-        -:/+osssso+-</tspan></text>
+<text x="28" y="331" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">  `+sso+:-`                 `.-/+oso:</tspan></text>
+<text x="28" y="349" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700"> `++:.                           `-/+/</tspan></text>
+<text x="28" y="367" font-size="13.5" xml:space="preserve"><tspan fill="#0e7490" font-weight="700"> .`                                 `/</tspan></text>
 <text x="368.8" y="42" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">shaya</tspan><tspan fill="#1f2328">@</tspan><tspan fill="#0e7490" font-weight="700">xeij</tspan></text>
 <text x="368.8" y="60" xml:space="preserve"><tspan fill="#1f2328">----------</tspan></text>
 <text x="368.8" y="78" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">OS</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">macOS 26, Arch Linux</tspan></text>
-<text x="368.8" y="96" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Uptime</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">24 years</tspan></text>
-<text x="368.8" y="114" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Host</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">MacBook Air M5 (2026)</tspan></text>
-<text x="368.8" y="132" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Host.Legacy</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">ThinkPad, Arch Linux + i3</tspan></text>
-<text x="368.8" y="150" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Kernel</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">M.Sc. AI, UPC Barcelona</tspan></text>
-<text x="368.8" y="168" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Shell</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">zsh + Starship</tspan></text>
-<text x="368.8" y="186" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Editor</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Neovim</tspan></text>
-<text x="368.8" y="222" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Programming</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Python, C++, Rust, TypeScript, SQL</tspan></text>
-<text x="368.8" y="240" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.ML</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">PyTorch, scikit-learn, XGBoost, LangGraph</tspan></text>
-<text x="368.8" y="258" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Cloud</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">AWS, Docker, Kubernetes, Terraform</tspan></text>
-<text x="368.8" y="276" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Data</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">PostgreSQL, Redis, Kafka</tspan></text>
-<text x="368.8" y="294" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Real</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">English, Persian, Spanish</tspan></text>
-<text x="368.8" y="312" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Hobbies.Software</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Minecraft Modding, Game AI</tspan></text>
-<text x="368.8" y="330" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Hobbies.Markets</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Options, Quant Finance</tspan></text>
-<text x="368.8" y="348" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Research</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">ML Models, Multi Agent Systems, Computer Vision</tspan></text>
-<rect x="368.8" y="370" width="24.4" height="24" fill="#aa0000"/>
-<rect x="393.2" y="370" width="24.4" height="24" fill="#00aa00"/>
-<rect x="417.6" y="370" width="24.4" height="24" fill="#aa5500"/>
-<rect x="442.0" y="370" width="24.4" height="24" fill="#0000aa"/>
-<rect x="466.3" y="370" width="24.4" height="24" fill="#aa00aa"/>
-<rect x="490.7" y="370" width="24.4" height="24" fill="#00aaaa"/>
-<rect x="515.1" y="370" width="24.4" height="24" fill="#aaaaaa"/>
+<text x="368.8" y="96" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Host</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Air M5</tspan></text>
+<text x="368.8" y="114" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Host.Legacy</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">ThinkPad, Arch Linux + i3</tspan></text>
+<text x="368.8" y="132" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Kernel</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">M.Sc. AI, UPC Barcelona</tspan></text>
+<text x="368.8" y="150" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Shell</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">zsh + Starship</tspan></text>
+<text x="368.8" y="168" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Editor</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Neovim</tspan></text>
+<text x="368.8" y="204" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Programming</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Python, C++, Rust, TypeScript, SQL</tspan></text>
+<text x="368.8" y="222" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.ML</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">PyTorch, scikit-learn, XGBoost, LangGraph</tspan></text>
+<text x="368.8" y="240" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Cloud</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">AWS, Docker, Kubernetes, Terraform</tspan></text>
+<text x="368.8" y="258" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Data</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">PostgreSQL, Redis, Kafka</tspan></text>
+<text x="368.8" y="276" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Languages.Real</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">English, Persian, Spanish</tspan></text>
+<text x="368.8" y="294" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Hobbies.Software</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Minecraft Modding, Game AI</tspan></text>
+<text x="368.8" y="312" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Hobbies.Markets</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">Options, Quant Finance</tspan></text>
+<text x="368.8" y="330" xml:space="preserve"><tspan fill="#0e7490" font-weight="700">Research</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#1f2328">ML Models, Multi Agent Systems, Computer Vision</tspan></text>
+<rect x="368.8" y="352" width="24.4" height="24" fill="#aa0000"/>
+<rect x="393.2" y="352" width="24.4" height="24" fill="#00aa00"/>
+<rect x="417.6" y="352" width="24.4" height="24" fill="#aa5500"/>
+<rect x="442.0" y="352" width="24.4" height="24" fill="#0000aa"/>
+<rect x="466.3" y="352" width="24.4" height="24" fill="#aa00aa"/>
+<rect x="490.7" y="352" width="24.4" height="24" fill="#00aaaa"/>
+<rect x="515.1" y="352" width="24.4" height="24" fill="#aaaaaa"/>
 </svg>
